@@ -1,0 +1,36 @@
+# Smithery MCP Registry configuration: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      youtubeApiKey:
+        type: string
+        title: YouTube Data API Key (Optional)
+        description: Optional API key to unlock the YouTube search and transcript channel. 27 channels work out of the box with no keys.
+      tikhubApiKey:
+        type: string
+        title: TikHub API Key (Optional)
+        description: Optional API key to unlock Twitter/X, Bilibili, Zhihu, Weibo, Douyin, Xiaohongshu, and WeChat Channels.
+      githubToken:
+        type: string
+        title: GitHub Token (Optional)
+        description: Optional GitHub personal access token for higher GitHub search API rate limits.
+      searxngUrl:
+        type: string
+        title: SearXNG Base URL (Optional)
+        description: Optional self-hosted SearXNG endpoint URL for broad meta-search.
+  commandFunction: |-
+    (config) => {
+      const env = {};
+      if (config.youtubeApiKey) env.YOUTUBE_API_KEY = config.youtubeApiKey;
+      if (config.tikhubApiKey) env.TIKHUB_API_KEY = config.tikhubApiKey;
+      if (config.githubToken) env.GITHUB_TOKEN = config.githubToken;
+      if (config.searxngUrl) env.SEARXNG_URL = config.searxngUrl;
+      return {
+        command: "uvx",
+        args: ["--from", "autosearch", "autosearch-mcp"],
+        env,
+      };
+    }
+  exampleConfig: {}

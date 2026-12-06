@@ -14,7 +14,7 @@
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange)](https://github.com/0xmariowu/Autosearch)
 [![MCP native](https://img.shields.io/badge/MCP-native-blue)](https://modelcontextprotocol.io)
 
-[Install](#install) · [Channels](docs/channels.mdx) · [MCP Setup](docs/mcp-clients.md) · [Examples](docs/) · [Docs](https://docs.autosearch.dev) · [中文](README.zh.md)
+[Site](https://www.autosearch.dev/) · [MCP Builder](https://www.autosearch.dev/mcp-builder/) · [40 Channels](https://www.autosearch.dev/channels/) · [Compare](https://www.autosearch.dev/compare/) · [Install](#install) · [Docs](https://docs.autosearch.dev) · [中文](README.zh.md)
 
 </div>
 
