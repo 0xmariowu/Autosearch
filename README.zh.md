@@ -20,9 +20,11 @@
 </p>
 
 <p align="center">
+  <a href="https://www.autosearch.dev/zh/">官网</a> &bull;
+  <a href="https://www.autosearch.dev/zh/mcp-builder/">MCP 配置生成器</a> &bull;
+  <a href="https://www.autosearch.dev/zh/channels/">40 个渠道</a> &bull;
+  <a href="https://www.autosearch.dev/zh/compare/">竞品对比</a> &bull;
   <a href="https://docs.autosearch.dev">文档</a> &bull;
-  <a href="https://docs.autosearch.dev/install">安装</a> &bull;
-  <a href="https://docs.autosearch.dev/channels">渠道</a> &bull;
   <a href="README.md">English</a>
 </p>
 

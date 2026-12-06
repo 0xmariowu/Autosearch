@@ -27,6 +27,18 @@
   "navbar": {
     "links": [
       {
+        "label": "MCP Builder",
+        "href": "https://www.autosearch.dev/mcp-builder/"
+      },
+      {
+        "label": "40 Channels",
+        "href": "https://www.autosearch.dev/channels/"
+      },
+      {
+        "label": "Compare APIs",
+        "href": "https://www.autosearch.dev/compare/"
+      },
+      {
         "type": "github",
         "href": "https://github.com/0xmariowu/Autosearch"
       }
